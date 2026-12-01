@@ -1,3 +1,8 @@
+# The project's own name: without it Compose names the project after this folder, "compose", the same as nine other
+# services' compose/ folders - each `up` called the others orphans, and `down` or --remove-orphans here would have
+# removed them (2026-12-01)
+name: builder_agent
+
 services:
   builder-agent:
     build:
